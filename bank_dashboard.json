@@ -1,0 +1,6 @@
+[
+  { "bt_name": "balance", "uri": "/api/v1/balance" },
+  { "bt_name": "withdraw", "uri": "/api/v1/withdraw" },
+  { "bt_name": "deposit", "uri": "/api/v1/deposit" },
+  { "bt_name": "transfer", "uri": "/api/v1/transfer" }
+]
